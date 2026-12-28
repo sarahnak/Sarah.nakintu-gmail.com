@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FieldEval · Sarah Nakintu</title>
-  <meta name="description" content="FieldEval tests whether AI systems work safely and reliably in the field, in real-world settings and local languages, before deployment. Its first flagship program covers more than 90 million speakers across five African languages.">
+  <meta name="description" content="FieldEval tests whether AI systems work safely and reliably in the field, in real-world settings and local languages, before deployment. Its first flagship program covers more than 80 million speakers across five African languages.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,34 +30,35 @@
         <p class="eyebrow">Founder</p>
         <h1 class="page-title">FieldEval</h1>
         <p class="page-lede">FieldEval tests whether AI systems work safely and reliably in the field. It checks how those systems perform in the real settings and local languages where people use them, before deployment.</p>
-        <p class="page-lede">The first flagship program is an AI safety evaluation across five African languages spoken by more than 90 million people: Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.</p>
+        <p class="page-lede">The first flagship program is an AI safety evaluation across five African languages spoken by more than 80 million speakers: Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.</p>
+        <p class="page-lede">FieldEval is an independent evaluation initiative led by Sarah Nakintu in partnership with Musizi University in Kampala and researchers at the University of Hamburg.</p>
       </header>
 
       <div class="prose">
         <h2>Why the first program starts with African languages</h2>
         <p>Most AI safety training and testing happens in English, and recent research shows safeguards don't reliably carry over to African languages.</p>
         <ul>
-          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes Dr Seid Muhie Yimam, who leads FieldEval's research and technical work, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal in most models tested.</li>
+          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes Dr Seid Muhie Yimam, who leads FieldEval's research and technical work, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal across most language and model pairs.</li>
           <li><a href="https://arxiv.org/abs/2605.18239">Marx and Dunaiski (2026)</a> found that in Afrikaans, Kiswahili, isiXhosa and isiZulu, attacks over several messages still work where single messages fail, and human red-teamers succeed more often than automated methods.</li>
-          <li><a href="https://arxiv.org/abs/2606.01322">TukaBench (2026)</a> found models often give confused answers instead of refusing, so a low attack rate doesn't mean a model is safe.</li>
+          <li><a href="https://arxiv.org/abs/2606.01322">TukaBench (2026)</a> found models often give off-topic answers instead of refusing, so a low attack rate doesn't mean a model is safe.</li>
         </ul>
         <p>The first program is built around four gaps in how AI safety is tested today.</p>
         <ul class="point-list">
           <li>
-            <strong>Five major languages, not two</strong>
-            <span>Frontier catastrophic-risk testing is still overwhelmingly English-only. The first program tests across five African languages spoken by more than 90 million people, Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic, where published refusal data is missing or thin.</span>
+            <strong>Five African languages</strong>
+            <span>Much frontier safety testing is still in English only. Our first program tests Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic, where published refusal data is missing or thin.</span>
           </li>
           <li>
-            <strong>Fluent speakers and code-switching, not machine translation</strong>
+            <strong>Prompts from fluent speakers</strong>
             <span>The few multilingual safety tests that exist mostly machine-translate English prompts. That misses how real speakers prompt models with local phrasing and code-switching, where safety filters often break.</span>
           </li>
           <li>
-            <strong>Whether AI safety judges work in African languages</strong>
+            <strong>Checks on AI safety judges</strong>
             <span>Labs rely heavily on automated judges to grade safety, with almost no evidence on whether they catch harmful outputs in African languages. Pairing native-speaker human grading with AI judges tests the evaluators themselves.</span>
           </li>
           <li>
-            <strong>Lab benchmarks and real-world deployment</strong>
-            <span>Testing both real chatbot behavior and how models behave under the hood shows whether a safety pass in an English lab holds up in the field.</span>
+            <strong>Real use and internal probing</strong>
+            <span>We test how chatbots respond to real users and, on open-weight models, probe internal refusal signals alongside chatbot outputs. This shows whether a safety pass in an English lab holds up in the field.</span>
           </li>
         </ul>
 
@@ -88,7 +89,7 @@
         </ul>
 
         <h2>Where we're starting</h2>
-        <p>The first flagship program covers more than 90 million speakers across Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot is with Musizi University in Kampala and tests Luganda and Lusoga, from December 2026 to June 2027.</p>
+        <p>Our first program covers Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot is with Musizi University in Kampala and tests Luganda and Lusoga, planned from December 2026 to June 2027, with additional language partners planned next.</p>
         <p class="page-links"><a href="/musizi/">See the Musizi pilot →</a></p>
 
         <h2>Beyond language safety</h2>
