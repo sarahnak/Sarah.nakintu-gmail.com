@@ -4,24 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FieldEval · Sarah Nakintu</title>
-  <meta name="description" content="FieldEval tests whether AI systems work safely and reliably in the field, in real-world settings and local languages, before deployment. Its first flagship program covers more than 90 million speakers across five African languages.">
+  <meta name="description" content="FieldEval tests whether AI systems work safely and reliably in the field, in real-world settings and local languages, before deployment. Its first flagship program covers more than 80 million speakers across five African languages.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..600,100,0&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <style>
-    .page-title { margin: 0 0 16px; font-size: 53px; line-height: 1.12; font-weight: 600; letter-spacing: -0.01em; }
-    .page-lede { margin: 0 0 40px; font-size: 19px; line-height: 1.55; color: var(--secondary); max-width: 680px; }
-    .prose { max-width: 720px; display: flex; flex-direction: column; gap: 20px; padding-bottom: 24px; }
-    .prose h2 { margin: 24px 0 0; font-size: 31px; }
-    .prose p, .prose li { font-size: 17px; line-height: 1.6; color: var(--secondary); }
-    .prose p { margin: 0; }
-    .prose ul { margin: 0; padding-left: 1.2em; }
-    @media (max-width: 768px) {
-      .page-title { font-size: 40px; }
-    }
-  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,52 +24,113 @@
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="subpage">
       <a class="home-back" href="/">← Home</a>
-      <p class="eyebrow">Founder</p>
-      <h1 class="page-title">FieldEval</h1>
-      <p class="page-lede">FieldEval tests whether AI systems work safely and reliably in the field. It checks how those systems perform in the real settings and local languages where people use them, before deployment.</p>
-      <p class="page-lede" style="margin-top:-24px">Its first flagship program is an AI safety evaluation across five African languages spoken by more than 90 million people: Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.</p>
+      <header class="page-header">
+        <p class="eyebrow">Founder</p>
+        <h1 class="page-title">FieldEval</h1>
+        <p class="page-lede">FieldEval tests whether AI systems work safely and reliably in the field. It checks how those systems perform in the real settings and local languages where people use them, before deployment.</p>
+        <p class="page-lede">The first flagship program is an AI safety evaluation across five African languages spoken by more than 80 million speakers: Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.</p>
+        <p class="page-lede">FieldEval is an independent evaluation initiative led by Sarah Nakintu in partnership with Musizi University in Kampala and researchers at the University of Hamburg.</p>
+      </header>
 
       <div class="prose">
         <h2>Why the first program starts with African languages</h2>
         <p>Most AI safety training and testing happens in English, and recent research shows safeguards don't reliably carry over to African languages.</p>
         <ul>
-          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes Dr Seid Muhie Yimam, who leads FieldEval's research and technical work, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal in most models tested.</li>
+          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes Dr Seid Muhie Yimam, who leads FieldEval's research and technical work, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal across most language and model pairs.</li>
           <li><a href="https://arxiv.org/abs/2605.18239">Marx and Dunaiski (2026)</a> found that in Afrikaans, Kiswahili, isiXhosa and isiZulu, attacks over several messages still work where single messages fail, and human red-teamers succeed more often than automated methods.</li>
-          <li><a href="https://arxiv.org/abs/2606.01322">TukaBench (2026)</a> found models often give confused answers instead of refusing, so a low attack rate doesn't mean a model is safe.</li>
+          <li><a href="https://arxiv.org/abs/2606.01322">TukaBench (2026)</a> found models often give off-topic answers instead of refusing, so a low attack rate doesn't mean a model is safe.</li>
         </ul>
-        <p>There are no published results yet on whether refusals hold for fluent speakers of Luganda or Lusoga. That's the gap the first program starts with.</p>
+        <p>The first program is built around four gaps in how AI safety is tested today.</p>
+        <ul class="point-list">
+          <li>
+            <strong>Five African languages</strong>
+            <span>Much frontier safety testing is still in English only. Our first program tests Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic, where published refusal data is missing or thin.</span>
+          </li>
+          <li>
+            <strong>Prompts from fluent speakers</strong>
+            <span>The few multilingual safety tests that exist mostly machine-translate English prompts. That misses how real speakers prompt models with local phrasing and code-switching, where safety filters often break.</span>
+          </li>
+          <li>
+            <strong>Checks on AI safety judges</strong>
+            <span>Labs rely heavily on automated judges to grade safety, with almost no evidence on whether they catch harmful outputs in African languages. Pairing native-speaker human grading with AI judges tests the evaluators themselves.</span>
+          </li>
+          <li>
+            <strong>Real use and internal probing</strong>
+            <span>We test how chatbots respond to real users and, on open-weight models, probe internal refusal signals alongside chatbot outputs. This shows whether a safety pass in an English lab holds up in the field.</span>
+          </li>
+        </ul>
 
         <h2>How it works</h2>
         <ul>
           <li>Native-speaker evaluators test whether frontier and open models refuse severe misuse requests in real-world local languages as reliably as in English.</li>
           <li>Harmless control prompts sit alongside those tests, so a refusal can be compared with an ordinary request.</li>
           <li>Automated safety judges are compared with the judgment of native speakers.</li>
-          <li>Findings go privately to the labs first. A public summary, with no working attacks, follows after a fix or after 90 days.</li>
+          <li>Findings go privately to the labs and model teams first. A public summary, with no working attacks, follows after a fix or after 90 days.</li>
           <li>We retest to see whether the fix holds.</li>
         </ul>
 
+        <h2>What we do with findings</h2>
+        <p>FieldEval shares results with the people who can act on them. Working attack prompts stay private.</p>
+        <ul class="point-list">
+          <li>
+            <strong>AI labs and model teams</strong>
+            <span>Safety failures and refusal gaps go first to frontier labs and open-weight model teams, including university and public-interest teams, so they can patch vulnerabilities before wider release.</span>
+          </li>
+          <li>
+            <strong>Policymakers and public-interest institutions</strong>
+            <span>Regulators, governments and institutional buyers get clear, policy-ready evidence on how models actually perform for African and non-English populations.</span>
+          </li>
+          <li>
+            <strong>University AI teams and local researchers</strong>
+            <span>African universities and research groups get the evaluation method, training and safe summary findings, without harmful exploit prompts, so they can run independent field evaluations themselves.</span>
+          </li>
+        </ul>
+
         <h2>Where we're starting</h2>
-        <p>The first flagship program covers more than 90 million speakers across Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot is with Musizi University in Kampala and tests Luganda and Lusoga, from December 2026 to June 2027. <a href="/musizi/">See the Musizi pilot →</a></p>
+        <p>Our first program covers Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot is with Musizi University in Kampala and tests Luganda and Lusoga, planned from December 2026 to June 2027, with additional language partners planned next.</p>
+        <p class="page-links"><a href="/musizi/">See the Musizi pilot →</a></p>
 
         <h2>Beyond language safety</h2>
         <p>FieldEval is built to evaluate deployed AI tools in the settings where people rely on them, including tools used for farm advice and health information, and tools used in public services. The same field method can support testing teams in other countries. If the first program works, the plan is a network of African university testing teams.</p>
-
-        <h2>Team</h2>
-        <ul>
-          <li><strong>Sarah Nakintu, Founder and Lead:</strong> Wrote the evaluation plan and leads partnerships, programs, funding and lab disclosure, bringing 13 years of experience in technology partnerships and governance at Meta and Verizon.</li>
-          <li><strong>Dr Seid Muhie Yimam, Technical and Research Lead (University of Hamburg):</strong> Leads FieldEval's research and technical work, building on published research on African language technology and how AI safety holds up across African languages.</li>
-          <li><strong>Dr Takako Mino, Pilot Lead (Co-Founder and Co-CEO, Musizi University):</strong> Leads the Musizi University AI Safety Pilot in Kampala, overseeing faculty supervision and institutional hosting of the native-speaker university engineering evaluators.</li>
-          <li><strong>Mark Atuhaire, Pilot Coordinator (Musizi University):</strong> Coordinates on-the-ground pilot operations and evaluator sessions at Musizi University in Kampala.</li>
-        </ul>
       </div>
+
+      <section class="team-section" aria-labelledby="team-heading">
+        <h2 id="team-heading">Team</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <p class="card-kicker">Founder and Lead</p>
+            <h3 class="team-name">Sarah Nakintu</h3>
+            <p class="team-affil">FieldEval</p>
+            <p>Wrote the evaluation plan and leads partnerships, programs, funding and lab disclosure, bringing 13 years of experience in technology partnerships and governance at Meta and Verizon.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Technical and Research Lead</p>
+            <h3 class="team-name">Dr Seid Muhie Yimam</h3>
+            <p class="team-affil">University of Hamburg</p>
+            <p>Leads FieldEval's research and technical work, building on published research on African language technology and how AI safety holds up across African languages.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Pilot Lead</p>
+            <h3 class="team-name">Dr Takako Mino</h3>
+            <p class="team-affil">Co-Founder and Co-CEO, Musizi University</p>
+            <p>Leads the Musizi University AI Safety Pilot in Kampala, overseeing faculty supervision and institutional hosting of the native-speaker university engineering evaluators.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Pilot Coordinator</p>
+            <h3 class="team-name">Mark Atuhaire</h3>
+            <p class="team-affil">Musizi University</p>
+            <p>Coordinates on-the-ground pilot operations and evaluator sessions at Musizi University in Kampala.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
     <section class="contact" id="contact">
       <div>
         <h2>Want to work with FieldEval?</h2>
-        <p class="contact-sub">For labs, safety institutes, researchers and funders.</p>
+        <p class="contact-sub">For labs, safety institutes, researchers, policymakers and funders.</p>
       </div>
       <a class="btn-invert" href="mailto:hello@sarahnakintu.com">hello@sarahnakintu.com</a>
     </section>

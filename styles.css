@@ -95,6 +95,167 @@ button:focus-visible {
 .home-back:hover { color: var(--accent-hover); }
 .home-back-end { margin: 48px 0 0; }
 
+/* Subpages: FieldEval and Musizi */
+.subpage { padding: 4px 0 0; }
+
+.page-header {
+  max-width: 720px;
+  margin: 8px 0 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: clamp(2.25rem, 4.5vw, 3.25rem);
+  line-height: 1.12;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.page-lede {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--secondary);
+  max-width: 680px;
+}
+
+.page-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin: 4px 0 0;
+}
+
+.page-links a {
+  font-size: 16px;
+  font-weight: 500;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.prose {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prose h2,
+.team-section h2 {
+  margin: 40px 0 12px;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.prose h2:first-child { margin-top: 0; }
+
+.prose p,
+.prose li {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--secondary);
+}
+
+.prose p { margin: 0; }
+
+.prose ul {
+  margin: 0;
+  padding-left: 1.25em;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.prose ul.point-list {
+  list-style: none;
+  padding-left: 0;
+  gap: 22px;
+}
+
+.prose a { font-weight: 500; }
+
+.point-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.point-list li {
+  margin: 0;
+  padding: 0 0 0 18px;
+  border-left: 2px solid var(--accent);
+}
+
+.point-list strong {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--text);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.point-list span {
+  display: block;
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--secondary);
+}
+
+.team-section { margin: 56px 0 0; }
+
+.team-section h2 { margin: 0 0 28px; }
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 28px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.team-card .card-kicker { margin: 0; }
+
+.team-name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.team-affil {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.team-card p:last-child {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--secondary);
+}
+
 .nav {
   display: flex;
   flex-wrap: wrap;
@@ -146,7 +307,7 @@ button:focus-visible {
   color: var(--accent);
 }
 
-h1, h2, .stat-num, .card-title, .quote, .logo {
+h1, h2, .stat-num, .card-title, .quote, .logo, .team-name {
   font-family: Fraunces, "Times New Roman", serif;
   font-optical-sizing: auto;
   font-variation-settings: "SOFT" 100, "WONK" 0;
@@ -498,10 +659,23 @@ body:has(.hero) .contact { border-radius: 16px; }
   .contact h2 { font-size: 31px; }
   .quote { font-size: 24px; }
   .quote-block { padding: 40px 28px; }
+  .page-header { margin-bottom: 36px; gap: 14px; }
+  .page-lede { font-size: 18px; }
+  .prose h2,
+  .team-section h2 { font-size: 28px; }
+  .prose h2 { margin-top: 32px; }
+  .prose h2:first-child { margin-top: 0; }
+  .team-section { margin-top: 40px; }
+  .team-grid { grid-template-columns: 1fr; gap: 16px; }
+  .team-card { padding: 24px; }
 }
 
 @media (max-width: 480px) {
   .wrap { padding: 0 20px; }
+  .page-title { font-size: 32px; }
+  .prose h2,
+  .team-section h2 { font-size: 28px; }
+  .team-name { font-size: 24px; }
   .stat-num { font-size: 38px; }
   .portrait { flex-basis: 56px; width: 56px; height: 56px; max-width: 56px; margin-inline: 0; border-radius: 50%; }
   .hero { padding: 28px 0 var(--space-section); }

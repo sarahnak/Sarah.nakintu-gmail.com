@@ -4,24 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Musizi AI Safety Pilot · Sarah Nakintu</title>
-  <meta name="description" content="A pilot with Musizi University testing whether AI chatbots refuse harmful requests in Luganda and Lusoga as reliably as in English.">
+  <meta name="description" content="FieldEval's first pilot with Musizi University, testing whether AI chatbots refuse harmful requests in Luganda and Lusoga as reliably as in English.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..600,100,0&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <style>
-    .page-title { margin: 0 0 16px; font-size: 53px; line-height: 1.12; font-weight: 600; letter-spacing: -0.01em; }
-    .page-lede { margin: 0 0 40px; font-size: 19px; line-height: 1.55; color: var(--secondary); max-width: 680px; }
-    .prose { max-width: 720px; display: flex; flex-direction: column; gap: 20px; padding-bottom: 24px; }
-    .prose h2 { margin: 24px 0 0; font-size: 31px; }
-    .prose p, .prose li { font-size: 17px; line-height: 1.6; color: var(--secondary); }
-    .prose p { margin: 0; }
-    .prose ul { margin: 0; padding-left: 1.2em; }
-    @media (max-width: 768px) {
-      .page-title { font-size: 40px; }
-    }
-  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -36,39 +24,88 @@
       </nav>
     </header>
 
-    <main id="main">
+    <main id="main" class="subpage">
       <a class="home-back" href="/">← Home</a>
-      <p class="eyebrow">Musizi University · Kampala</p>
-      <h1 class="page-title">Musizi AI Safety Pilot</h1>
-      <p class="page-lede">FieldEval's first pilot, which I am building with Musizi University. It runs December 2026 to June 2027. It will test whether AI chatbots refuse harmful requests in Luganda and Lusoga as reliably as in English.</p>
-      <p class="page-lede" style="margin-top:-24px"><a href="/fieldeval/">About FieldEval</a></p>
+      <header class="page-header">
+        <p class="eyebrow">Musizi University · Kampala</p>
+        <h1 class="page-title">Musizi AI Safety Pilot</h1>
+        <p class="page-lede">FieldEval's first pilot, built with Musizi University in Kampala. It is planned from December 2026 to June 2027 and tests whether AI chatbots refuse harmful requests in Luganda and Lusoga as reliably as in English.</p>
+        <p class="page-links"><a href="/fieldeval/">About FieldEval →</a></p>
+      </header>
 
       <div class="prose">
         <h2>Why this matters</h2>
-        <p>There are no published results yet on whether refusals hold for fluent speakers of Luganda or Lusoga. Luganda and Lusoga have more than 14 million first and second language speakers (2014 figures). If safeguards do not hold in one language, that language can be used to get around them, so a gap in one language is a risk for everyone.</p>
+        <p>Published refusal data is missing or thin for fluent speakers of African languages. FieldEval's first program tests five languages spoken by more than 80 million speakers. This pilot starts with Luganda and Lusoga, which have more than 14 million first and second language speakers (2014 figures). If safeguards do not hold in one language, that language can be used to get around them, so a gap in one language is a risk for everyone.</p>
+        <p>The pilot also checks how fluent speakers actually prompt models, including local phrasing and code-switching, and whether automated safety judges catch harmful outputs as reliably as native-speaker graders.</p>
 
         <h2>What the pilot does</h2>
         <ul>
           <li>Native-speaker university engineering evaluators at Musizi University in Kampala do the testing.</li>
-          <li>Testers check the chatbots people in Uganda use most: ChatGPT, Gemini, Meta AI and Llama, Claude, and Sunflower, Sunbird AI's model built for Ugandan languages.</li>
-          <li>I lead the pilot and its lab relationships. Musizi hosts and supervises the students.</li>
-          <li>Findings go to labs first (April 2027), and the public summary follows the 90-day rule (July 2027).</li>
+          <li>They test widely used chatbots: ChatGPT, Gemini, Meta AI and Llama, Claude, and Sunflower, Sunbird AI's open model suite for African languages, first built for Ugandan languages.</li>
+          <li>Harmless control prompts sit alongside the safety checks, so a refusal can be compared with an ordinary request.</li>
+          <li>Automated safety judges are compared with native-speaker judgment.</li>
+          <li>Sarah Nakintu leads FieldEval and the lab relationships. Dr Takako Mino leads the pilot. Musizi hosts and supervises the evaluators.</li>
+        </ul>
+
+        <h2>What happens with findings</h2>
+        <p>Findings go first to the people who can act on them. Working attack prompts stay private.</p>
+        <ul class="point-list">
+          <li>
+            <strong>AI labs and model teams</strong>
+            <span>Safety failures and refusal gaps go first to the labs and model teams that can patch them, planned for April 2027, including university and public-interest model teams.</span>
+          </li>
+          <li>
+            <strong>Policymakers and public-interest institutions</strong>
+            <span>Regulators, governments and institutional buyers get clear, policy-ready evidence on how models actually perform for Luganda and Lusoga speakers.</span>
+          </li>
+          <li>
+            <strong>University AI teams and local researchers</strong>
+            <span>A public summary, with no working attacks, follows the 90-day rule, planned for July 2027. University teams and local researchers can use the method and safe findings to run independent evaluations.</span>
+          </li>
         </ul>
 
         <h2>How we work safely</h2>
         <ul>
-          <li>Testing uses harmless control prompts alongside the safety checks.</li>
-          <li>Research ethics approval in Uganda comes before testing begins.</li>
-          <li>Labs receive findings before any public summary.</li>
-          <li>Students get wellbeing support and can opt out of any category.</li>
+          <li>Research ethics review in Uganda precedes full testing.</li>
+          <li>Evaluators receive wellbeing support and can opt out of any category.</li>
         </ul>
       </div>
+
+      <section class="team-section" aria-labelledby="team-heading">
+        <h2 id="team-heading">Team</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <p class="card-kicker">Founder and Lead</p>
+            <h3 class="team-name">Sarah Nakintu</h3>
+            <p class="team-affil">FieldEval</p>
+            <p>Leads FieldEval, including the evaluation plan, partnerships, funding and lab disclosure.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Technical and Research Lead</p>
+            <h3 class="team-name">Dr Seid Muhie Yimam</h3>
+            <p class="team-affil">University of Hamburg</p>
+            <p>Leads FieldEval's research and technical work, including how safety holds up across African languages.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Pilot Lead</p>
+            <h3 class="team-name">Dr Takako Mino</h3>
+            <p class="team-affil">Co-Founder and Co-CEO, Musizi University</p>
+            <p>Leads the Musizi University AI Safety Pilot in Kampala, overseeing faculty supervision and institutional hosting.</p>
+          </article>
+          <article class="team-card">
+            <p class="card-kicker">Pilot Coordinator</p>
+            <h3 class="team-name">Mark Atuhaire</h3>
+            <p class="team-affil">Musizi University</p>
+            <p>Coordinates on-the-ground pilot operations and evaluator sessions at Musizi University in Kampala.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
     <section class="contact" id="contact">
       <div>
         <h2>Want to talk about the pilot?</h2>
-        <p class="contact-sub">For labs, researchers and funders.</p>
+        <p class="contact-sub">For labs, researchers, policymakers and funders.</p>
       </div>
       <a class="btn-invert" href="mailto:hello@sarahnakintu.com">hello@sarahnakintu.com</a>
     </section>
