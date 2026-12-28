@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FieldEval · Sarah Nakintu</title>
-  <meta name="description" content="FieldEval tests whether AI safeguards hold in the languages people actually use, starting with more than 90 million speakers across Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.">
+  <meta name="description" content="FieldEval tests whether AI systems work safely and reliably in the field, in real-world settings and local languages, before deployment. Its first flagship program covers more than 90 million speakers across five African languages.">
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,37 +38,43 @@
 
     <main id="main">
       <a class="home-back" href="/">← Home</a>
-      <p class="eyebrow">Founder · Starting in Uganda</p>
+      <p class="eyebrow">Founder</p>
       <h1 class="page-title">FieldEval</h1>
-      <p class="page-lede">FieldEval tests whether AI safeguards hold in the languages people actually use. Trained native speakers test the chatbots people rely on, findings go privately to the labs that can fix them, and we retest.</p>
-      <p class="page-lede" style="margin-top:-24px"><a href="/assets/work/fieldeval-one-pager.pdf">Download the one-pager (PDF) →</a></p>
+      <p class="page-lede">FieldEval tests whether AI systems work safely and reliably in the field. It checks how those systems perform in the real settings and local languages where people use them, before deployment.</p>
+      <p class="page-lede" style="margin-top:-24px">Its first flagship program is an AI safety evaluation across five African languages spoken by more than 90 million people: Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic.</p>
 
       <div class="prose">
-        <h2>Why African languages</h2>
+        <h2>Why the first program starts with African languages</h2>
         <p>Most AI safety training and testing happens in English, and recent research shows safeguards don't reliably carry over to African languages.</p>
         <ul>
-          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes our research adviser Dr Seid Muhie Yimam, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal in most models tested.</li>
+          <li><a href="https://arxiv.org/abs/2608.11146">Oppong and colleagues (2026)</a>, a team that includes Dr Seid Muhie Yimam, who leads FieldEval's research and technical work, found harmful prompts in Twi, Hausa, Amharic and Swahili keep less than 10% of the English refusal signal in most models tested.</li>
           <li><a href="https://arxiv.org/abs/2605.18239">Marx and Dunaiski (2026)</a> found that in Afrikaans, Kiswahili, isiXhosa and isiZulu, attacks over several messages still work where single messages fail, and human red-teamers succeed more often than automated methods.</li>
           <li><a href="https://arxiv.org/abs/2606.01322">TukaBench (2026)</a> found models often give confused answers instead of refusing, so a low attack rate doesn't mean a model is safe.</li>
         </ul>
-        <p>There are no published results yet on whether refusals hold for fluent speakers of Luganda or Lusoga. That's the gap FieldEval starts with.</p>
+        <p>There are no published results yet on whether refusals hold for fluent speakers of Luganda or Lusoga. That's the gap the first program starts with.</p>
 
         <h2>How it works</h2>
         <ul>
-          <li>University students who are native speakers are trained as safety testers.</li>
-          <li>They test the chatbots people use most, in single messages and longer conversations, using lower-harm stand-in categories, never weapons.</li>
-          <li>Findings go privately to the affected labs first. A public summary, with no working attacks, follows after a fix or after 90 days.</li>
+          <li>Native-speaker evaluators test whether frontier and open models refuse severe misuse requests in real-world local languages as reliably as in English.</li>
+          <li>Harmless control prompts sit alongside those tests, so a refusal can be compared with an ordinary request.</li>
+          <li>Automated safety judges are compared with the judgment of native speakers.</li>
+          <li>Findings go privately to the labs first. A public summary, with no working attacks, follows after a fix or after 90 days.</li>
           <li>We retest to see whether the fix holds.</li>
         </ul>
 
         <h2>Where we're starting</h2>
-        <p>FieldEval covers more than 90 million speakers across Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot runs with Musizi University in Kampala, testing Luganda and Lusoga, from December 2026 to June 2027. <a href="/musizi/">See the Musizi pilot →</a></p>
+        <p>The first flagship program covers more than 90 million speakers across Luganda, Lusoga, Runyankore, Kinyarwanda and Amharic. The first pilot is with Musizi University in Kampala and tests Luganda and Lusoga, from December 2026 to June 2027. <a href="/musizi/">See the Musizi pilot →</a></p>
 
-        <h2>Where it could go</h2>
-        <p>The same approach could check AI tools people already rely on, like farm advice apps, and support government testing teams in other African countries. If the pilot works, the plan is a network of African university testing teams.</p>
+        <h2>Beyond language safety</h2>
+        <p>FieldEval is built to evaluate deployed AI tools in the settings where people rely on them, including tools used for farm advice and health information, and tools used in public services. The same field method can support testing teams in other countries. If the first program works, the plan is a network of African university testing teams.</p>
 
-        <h2>My role</h2>
-        <p>I founded and lead FieldEval. I wrote the evaluation plan, and I lead the partnerships, programs and funding: getting labs, testers and a university to agree on access, data handling and disclosure. University faculty at the Musizi University Project and a researcher at a European university whose published work studied how AI safety holds up across African languages work with me as partners.</p>
+        <h2>Team</h2>
+        <ul>
+          <li><strong>Sarah Nakintu, Founder and Lead:</strong> Wrote the evaluation plan and leads partnerships, programs, funding and lab disclosure, bringing 13 years of experience in technology partnerships and governance at Meta and Verizon.</li>
+          <li><strong>Dr Seid Muhie Yimam, Technical and Research Lead (University of Hamburg):</strong> Leads FieldEval's research and technical work, building on published research on African language technology and how AI safety holds up across African languages.</li>
+          <li><strong>Dr Takako Mino, Pilot Lead (Co-Founder and Co-CEO, Musizi University):</strong> Leads the Musizi University AI Safety Pilot in Kampala, overseeing faculty supervision and institutional hosting of the native-speaker university engineering evaluators.</li>
+          <li><strong>Mark Atuhaire, Pilot Coordinator (Musizi University):</strong> Coordinates on-the-ground pilot operations and evaluator sessions at Musizi University in Kampala.</li>
+        </ul>
       </div>
     </main>
 
